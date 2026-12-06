@@ -1,0 +1,11 @@
+openclaw.json
+**/openclaw.json
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.db
+*credentials*
+*secret*
+*token*
